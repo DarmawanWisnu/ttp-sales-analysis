@@ -1,0 +1,253 @@
+# ============================================================
+# Data Analyst Project - Git Ignore
+# Python | SQL | Power BI | Excel | Jupyter | Temporary Files
+# ============================================================
+
+# ------------------------------------------------------------
+# 1. Secrets, credentials, and local environment files
+# ------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.template
+.secrets/
+.credentials/
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+token.json
+client_secret*.json
+service_account*.json
+*-service-account*.json
+
+# ------------------------------------------------------------
+# 2. Python environments, caches, and build artifacts
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.python-version.local
+pip-wheel-metadata/
+.eggs/
+*.egg
+*.egg-info/
+dist/
+build/
+site-packages/
+.python-version
+
+# Python test, lint, type-check, and coverage outputs
+.pytest_cache/
+.tox/
+.nox/
+.mypy_cache/
+.dmypy.json
+.dmypy.json.lock
+.ruff_cache/
+.pyre/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+nosetests.xml
+junit.xml
+
+# Jupyter Notebook runtime/checkpoint files
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+.jupyter_cache/
+
+# Python packaging / tooling local state
+.pytest_cache/
+.poetry/
+.pdm-python
+.pdm-build/
+
+# ------------------------------------------------------------
+# 3. Data files: keep private, raw, and locally processed data
+# ------------------------------------------------------------
+# Do not commit confidential, personal, or client-provided datasets.
+/data/raw/
+/data/private/
+/data/confidential/
+/data/external/
+/data/processed/
+/exports/private/
+/exports/confidential/
+
+# This source workbook contains contact information (PII).
+brand_data.xlsx
+
+# Local database files and database engine artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.db3
+*.duckdb
+*.wal
+*.shm
+*.mdf
+*.ndf
+*.ldf
+*.bak
+*.trn
+*.ibd
+ibdata1
+*.dump
+*.backup
+
+# Keep approved, synthetic, or public sample data in a clearly
+# named folder such as data/sample/ (unless it contains secrets).
+
+# ------------------------------------------------------------
+# 4. SQL clients, local database tooling, and generated logs
+# ------------------------------------------------------------
+# Keep source SQL scripts (*.sql) tracked by Git.
+# Ignore local SQL client/workspace settings and generated logs.
+.sqlfluff/
+.sqlx/
+.dbt/
+target/
+dbt_packages/
+logs/
+*.sql.log
+*.query.log
+*.sql.gz
+
+# Common local database client metadata
+.DBeaverData/
+.metadata/
+.idea/dataSources/
+
+# ------------------------------------------------------------
+# 5. Power BI Desktop / Power Query local cache and recovery
+# ------------------------------------------------------------
+# Keep final .pbix, .pbit, and .pbip project files tracked.
+.pbi/
+**/.pbi/
+*.pbix.autorecover
+*.pbit.autorecover
+*.pbix.lock
+*.pbit.lock
+*.abf
+
+# ------------------------------------------------------------
+# 6. Excel / Microsoft Office temporary and lock files
+# ------------------------------------------------------------
+# Keep final .xlsx, .xlsm, .xlsb, .xls, and .csv deliverables tracked.
+~$*
+~*.tmp
+*.xlk
+*.wbk
+*.tmp
+*.temp
+*.autosave
+*.asd
+*.opendocument
+
+# Office and LibreOffice temporary lock files
+.~lock.*#
+*.lck
+
+# ------------------------------------------------------------
+# 7. General temporary files, logs, and cache directories
+# ------------------------------------------------------------
+*.log
+logs/
+tmp/
+temp/
+.temp/
+.cache/
+cache/
+__cache__/
+*.cache
+*.swp
+*.swo
+*.swn
+*.orig
+*.rej
+*.old
+*~
+
+# ------------------------------------------------------------
+# 8. Operating system files
+# ------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+
+# ------------------------------------------------------------
+# 9. IDEs and code editors
+# ------------------------------------------------------------
+.vscode/
+.idea/
+*.code-workspace
+
+# ------------------------------------------------------------
+# 10. Node.js / JavaScript tooling (for docs, dashboards, or apps)
+# ------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.eslintcache
+.parcel-cache/
+.next/
+.nuxt/
+
+# ------------------------------------------------------------
+# 11. R / RStudio and statistical analysis tooling
+# ------------------------------------------------------------
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+renv/library/
+renv/staging/
+
+# ------------------------------------------------------------
+# 12. Conda and virtual environment local state
+# ------------------------------------------------------------
+.conda/
+conda-bld/
+
+# ------------------------------------------------------------
+# 13. Generated documentation / site build output
+# ------------------------------------------------------------
+_site/
+.site/
+
+# ------------------------------------------------------------
+# 14. Project-specific local working files
+# ------------------------------------------------------------
+.local/
+.work/
+working/
+raw/Recipe.xlsx
+TTP_Sales_Analytics_Tutorial.pdf
+Tutorial Click-by-Click Dashboard Teh Tarik Peranakan.pdf
+
+# End of file
